@@ -1,0 +1,22 @@
+﻿# Dependencies & Virtual Environments
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local Database & Exported Security Logs (Keep personal logs private)
+*.db
+*.sqlite
+*.sqlite3
+sample_logs/windows_security_export.json
+sample_logs/live_stream.json
+backend/data/*
+!backend/data/.gitkeep
+
+# Environment & Build Artifacts
+.env
+.env.local
+dist/
+build/
+.DS_Store

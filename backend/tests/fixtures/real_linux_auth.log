@@ -1,0 +1,24 @@
+Dec  5 09:04:45 prod-bastion sshd[14001]: Failed password for root from 45.33.32.156 port 51201 ssh2
+Dec  5 09:04:50 prod-bastion sshd[14002]: Failed password for invalid user admin from 45.33.32.156 port 51202 ssh2
+Dec  5 09:04:55 prod-bastion sshd[14003]: Failed password for root from 45.33.32.156 port 51203 ssh2
+Dec  5 09:05:05 prod-bastion sshd[14004]: Failed password for ubuntu from 45.33.32.156 port 51204 ssh2
+Dec  5 09:05:15 prod-bastion sshd[14005]: Failed password for invalid user postgres from 45.33.32.156 port 51205 ssh2
+Dec  5 09:05:18 prod-bastion sshd[14006]: Invalid user testadmin from 45.33.32.156 port 51206
+Dec  5 09:05:19 prod-bastion sshd[14006]: error: maximum authentication attempts exceeded for invalid user testadmin from 45.33.32.156 port 51206 ssh2 [preauth]
+Dec  5 09:05:22 prod-bastion sshd[14007]: message repeated 2 times: [ Failed password for root from 45.33.32.156 port 51207 ssh2]
+Dec  5 09:05:23 prod-bastion sshd[14006]: Received disconnect from 45.33.32.156 port 51206:11: Bye Bye [preauth]
+Dec  5 09:05:24 prod-bastion sshd[14006]: Connection closed by invalid user testadmin 45.33.32.156 port 51206 [preauth]
+Dec  5 09:06:00 prod-bastion sshd[14100]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=198.51.100.44  user=deploy
+Dec  5 09:06:05 prod-bastion sshd[14101]: Failed password for deploy from 198.51.100.44 port 52001 ssh2
+Dec  5 09:06:15 prod-bastion sshd[14102]: Failed password for deploy from 198.51.100.44 port 52002 ssh2
+Dec  5 09:06:25 prod-bastion sshd[14103]: Failed password for deploy from 198.51.100.44 port 52003 ssh2
+Dec  5 09:06:35 prod-bastion sshd[14104]: Failed password for deploy from 198.51.100.44 port 52004 ssh2
+Dec  5 09:06:45 prod-bastion sshd[14105]: Failed password for deploy from 198.51.100.44 port 52005 ssh2
+Dec  5 09:07:00 prod-bastion sshd[14106]: Accepted password for deploy from 198.51.100.44 port 52010 ssh2
+Dec  5 09:07:01 prod-bastion sshd[14106]: pam_unix(sshd:session): session opened for user deploy(uid=1000) by (uid=0)
+Dec  5 09:07:30 prod-bastion sudo:   deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status ssh
+Dec  5 09:08:00 prod-bastion sshd[14120]: Accepted publickey for ubuntu from 10.0.1.15 port 49100 ssh2: RSA SHA256:xyz123
+Dec  5 09:09:00 prod-bastion CRON[8801]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  5 09:09:05 prod-bastion systemd-logind[712]: New session 104 of user ubuntu.
+Dec  5 09:10:00 prod-bastion useradd[9012]: new user: name=audit_svc, UID=1005, GID=1005, home=/home/audit_svc, shell=/bin/bash
+CORRUPTED_RAW_ENTRY_MISSING_SYSLOG_HEADER
